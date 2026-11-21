@@ -1,0 +1,6 @@
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*.csv
+data/processed/*.dta
+data/processed/*.sav
+!data/processed/*.png
