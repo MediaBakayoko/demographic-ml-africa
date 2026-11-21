@@ -1,5 +1,5 @@
 """
-04_child_mortality.py — Classification du risque de mortalité infantile/juvénile (avant 5 ans).
+04_child_mortality.py  -  Classification du risque de mortalité infantile/juvénile (avant 5 ans).
 
 Utilise le fichier Births Recode (BR) pour modéliser le risque de décès avant 5 ans en fonction
 des caractéristiques maternelles, du ménage et de la région.
@@ -52,7 +52,7 @@ def run():
     plt.plot(fpr, tpr, label=f"Random Forest (AUC={auc:.3f})")
     plt.plot([0, 1], [0, 1], "k--")
     plt.xlabel("Taux de faux positifs"); plt.ylabel("Taux de vrais positifs")
-    plt.title("Courbe ROC — mortalité avant 5 ans")
+    plt.title("Courbe ROC  -  mortalité avant 5 ans")
     plt.legend(); plt.tight_layout()
     plt.savefig(os.path.join(FIG_DIR, "child_mortality_roc.png"), dpi=150)
     plt.close()

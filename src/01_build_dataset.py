@@ -15,7 +15,7 @@ Variables DHS standards utilisées (noms génériques du dictionnaire DHS Recode
     hv009 : taille du ménage
     hv025 : milieu de résidence (1=urbain, 2=rural)
     hv024 : région
-    hv270 : indice de richesse (quintile) — wealth index DHS, NE PAS confondre avec fécondité/mortalité
+    hv270 : indice de richesse (quintile)  -  wealth index DHS, NE PAS confondre avec fécondité/mortalité
     hv201/hv205 : source eau / type toilettes
     hv206 : électricité
     v012 : âge de la femme
@@ -29,7 +29,7 @@ Variables DHS standards utilisées (noms génériques du dictionnaire DHS Recode
 
 IMPORTANT (fécondité/mortalité vs quintile de richesse) :
 - La cible de fécondité est le nombre d'enfants nés vivants (v201) ou le taux de fécondité par
-  groupe d'âge — jamais confondu avec le quintile de richesse (hv270/v190), qui est un indice
+  groupe d'âge  -  jamais confondu avec le quintile de richesse (hv270/v190), qui est un indice
   RELATIF de patrimoine (ACP sur les biens du ménage), pas une mesure de fécondité ou de pauvreté
   monétaire.
 - La cible de mortalité infantile est construite à partir du fichier Births Recode (b5, b7).
@@ -90,7 +90,7 @@ def build_household():
 
 
 def build_women():
-    """Construit le dataset femmes (Individual Women's Recode, IR) — fécondité."""
+    """Construit le dataset femmes (Individual Women's Recode, IR)  -  fécondité."""
     ir = _read_recode("CIIR")
 
     cols_map = {
@@ -113,7 +113,7 @@ def build_women():
 
 
 def build_births():
-    """Construit le dataset naissances (Births Recode, BR) — mortalité infantile."""
+    """Construit le dataset naissances (Births Recode, BR)  -  mortalité infantile."""
     br = _read_recode("CIBR")
 
     cols_map = {

@@ -1,5 +1,5 @@
 """
-03_fertility_analysis.py — Analyse des facteurs explicatifs de la fécondité.
+03_fertility_analysis.py  -  Analyse des facteurs explicatifs de la fécondité.
 
 Modélise le nombre d'enfants nés vivants (v201) en fonction de l'âge, du niveau d'instruction,
 du milieu de résidence, de l'utilisation de la contraception, via Random Forest (feature
@@ -46,7 +46,7 @@ def run():
     pred = rf.predict(X_test)
     r2 = r2_score(y_test, pred, sample_weight=w_test)
     mae = mean_absolute_error(y_test, pred, sample_weight=w_test)
-    print(f"Random Forest — R²={r2:.3f}, MAE={mae:.2f} enfants")
+    print(f"Random Forest  -  R²={r2:.3f}, MAE={mae:.2f} enfants")
 
     importances = pd.Series(rf.feature_importances_, index=feats).sort_values(ascending=False)
     plt.figure(figsize=(7, 5))

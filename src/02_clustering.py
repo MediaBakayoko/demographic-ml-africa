@@ -1,5 +1,5 @@
 """
-02_clustering.py — Segmentation socioéconomique des ménages (K-Means + PCA).
+02_clustering.py  -  Segmentation socioéconomique des ménages (K-Means + PCA).
 
 Construit une typologie de ménages à partir des conditions de vie (indépendante du wealth index
 DHS natif, utilisée comme validation croisée méthodologique).
@@ -42,7 +42,7 @@ def run():
     explained = pca.explained_variance_ratio_
     plt.figure(figsize=(6, 4))
     plt.bar(range(1, n_comp + 1), explained * 100)
-    plt.title("ACP — Variance expliquée (conditions de vie, EDS Côte d'Ivoire)")
+    plt.title("ACP  -  Variance expliquée (conditions de vie, EDS Côte d'Ivoire)")
     plt.xlabel("Composante"); plt.ylabel("% variance")
     plt.tight_layout()
     plt.savefig(os.path.join(FIG_DIR, "pca_variance.png"), dpi=150)

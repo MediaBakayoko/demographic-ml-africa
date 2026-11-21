@@ -1,5 +1,5 @@
 """
-05_mapping.py — Cartographie des disparités régionales de fécondité et mortalité infantile
+05_mapping.py  -  Cartographie des disparités régionales de fécondité et mortalité infantile
 (33 régions administratives de Côte d'Ivoire, réutilise le fond de carte GADM niveau 2).
 
 Nécessite data/raw/gadm_civ2/gadm41_CIV_2.json (GADM 4.1, libre, https://gadm.org).
@@ -23,7 +23,7 @@ REPORT_DIR = os.path.join(BASE, "reports")
 MAP_DIR = os.path.join(REPORT_DIR, "maps")
 os.makedirs(MAP_DIR, exist_ok=True)
 
-# Codes région DHS Côte d'Ivoire (hv024/v024) — à ajuster selon le dictionnaire de variables
+# Codes région DHS Côte d'Ivoire (hv024/v024)  -  à ajuster selon le dictionnaire de variables
 # fourni avec les données (les codes DHS diffèrent potentiellement du découpage EHCVM/INS).
 REGION_MAP_DHS = {}  # À compléter après réception des données (voir data-dictionary DHS)
 
@@ -72,17 +72,17 @@ def run():
             ]:
                 fig, ax = plt.subplots(figsize=(9, 9))
                 merged.plot(column=col, cmap=cmap, legend=True, ax=ax, edgecolor="black", linewidth=0.5)
-                ax.set_title(f"{label} par région — Côte d'Ivoire (EDS/DHS)")
+                ax.set_title(f"{label} par région  -  Côte d'Ivoire (EDS/DHS)")
                 ax.axis("off")
                 plt.tight_layout()
                 plt.savefig(os.path.join(MAP_DIR, fname), dpi=200, bbox_inches="tight")
                 plt.close()
             print("Cartes sauvegardées.")
         else:
-            print("Fond de carte ou correspondance des régions DHS->GADM manquante — "
+            print("Fond de carte ou correspondance des régions DHS->GADM manquante  -  "
                   "compléter REGION_MAP_DHS après réception des données et du dictionnaire DHS.")
     except ImportError:
-        print("geopandas non installé — tableau seul produit.")
+        print("geopandas non installé  -  tableau seul produit.")
 
     return agg
 

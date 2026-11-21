@@ -5,7 +5,7 @@ Quels facteurs démographiques, socioéconomiques et liés aux conditions de vie
 différences de fécondité et permettent de construire des profils de ménages en Côte d'Ivoire ?
 
 ## Source des données
-**Enquête Démographique et de Santé (EDS/DHS) — Côte d'Ivoire**, DHS Program (USAID/ICF),
+**Enquête Démographique et de Santé (EDS/DHS)  -  Côte d'Ivoire**, DHS Program (USAID/ICF),
 en partenariat avec l'Institut National de la Statistique.
 
 - Portail : https://dhsprogram.com/data/
@@ -17,7 +17,7 @@ en partenariat avec l'Institut National de la Statistique.
 > ⚠️ **Conditions d'utilisation DHS** : les microdonnées individuelles ne doivent **jamais être
 > redistribuées**, ni directement ni via un outil/dashboard (clause explicite des conditions
 > d'utilisation DHS). Ce dépôt ne contient donc **aucune microdonnée brute ni dérivée au niveau
-> individuel** — uniquement le code, la méthodologie, et des résultats agrégés (statistiques,
+> individuel**  -  uniquement le code, la méthodologie, et des résultats agrégés (statistiques,
 > graphiques, cartes). Voir `data/raw/README.md` pour la procédure d'obtention des données.
 
 ## Objectifs
@@ -25,7 +25,7 @@ en partenariat avec l'Institut National de la Statistique.
 2. Construire des profils socioéconomiques de ménages (richesse, éducation, conditions de vie).
 3. Explorer les facteurs associés au risque de mortalité infantile/juvénile.
 4. Distinguer explicitement le **quintile de richesse** (indice d'actifs relatif, construit par
-   DHS via ACP sur les biens du ménage) des indicateurs de fécondité et de mortalité — ce sont
+   DHS via ACP sur les biens du ménage) des indicateurs de fécondité et de mortalité  -  ce sont
    des concepts différents qui ne doivent pas être confondus dans l'interprétation.
 
 ## Méthodologie
@@ -68,7 +68,7 @@ Voir [`ARTICLE.md`](ARTICLE.md) pour l'analyse narrative complète avec interpr�
 résultats et recommandations.
 
 ## Auteur
-Média Marcel Bakayoko — Expert géomatique / données géospatiales & agricoles / GeoAI / Suivi-Évaluation.
+Média Marcel Bakayoko  -  Expert géomatique / données géospatiales & agricoles / GeoAI / Suivi-Évaluation.
 
 ## Licence des données
 Microdonnées EDS/DHS Côte d'Ivoire © DHS Program (USAID/ICF), accès sous licence de recherche
