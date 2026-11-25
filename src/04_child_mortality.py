@@ -18,13 +18,13 @@ from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import roc_auc_score, roc_curve, classification_report
 
 BASE = os.path.join(os.path.dirname(__file__), "..")
-IN_PATH = os.path.join(BASE, "data", "processed", "births_dataset.csv")
+IN_PATH = os.path.join(BASE, "data", "processed", "child_mortality.csv")
 REPORT_DIR = os.path.join(BASE, "reports")
 FIG_DIR = os.path.join(REPORT_DIR, "figures")
 os.makedirs(FIG_DIR, exist_ok=True)
 
-FEATURES = ["age_mere", "region", "milieu", "instruction_mere", "quintile_richesse"]
-TARGET = "mortalite_5ans"
+FEATURES = ["region", "milieu", "instruction_mere", "quintile_richesse"]
+TARGET = "deces"
 
 
 def run():
@@ -33,7 +33,7 @@ def run():
     X = df[feats].apply(pd.to_numeric, errors="coerce")
     X = X.fillna(X.median())
     y = df[TARGET].astype(int)
-    w = df["poids_raw"] / 1_000_000 if "poids_raw" in df.columns else np.ones(len(df))
+    w = df["poids_femme"] if "poids_femme" in df.columns else np.ones(len(df))
 
     X_train, X_test, y_train, y_test, w_train, w_test = train_test_split(
         X, y, w, test_size=0.25, stratify=y, random_state=42

@@ -19,13 +19,13 @@ from sklearn.cluster import KMeans
 from sklearn.metrics import silhouette_score
 
 BASE = os.path.join(os.path.dirname(__file__), "..")
-IN_PATH = os.path.join(BASE, "data", "processed", "household_dataset.csv")
+IN_PATH = os.path.join(BASE, "data", "processed", "menage_summary.csv")
 OUT_DIR = os.path.join(BASE, "data", "processed")
 FIG_DIR = os.path.join(BASE, "reports", "figures")
 REPORT_DIR = os.path.join(BASE, "reports")
 os.makedirs(FIG_DIR, exist_ok=True)
 
-LIVING_VARS = ["electricite", "eau_amelioree", "taille_menage"]
+LIVING_VARS = ["electrifie", "source_eau", "taille_menage", "quintile_richesse"]
 
 
 def run():
@@ -72,8 +72,8 @@ def run():
     df["cluster"] = km.labels_
     df.to_csv(os.path.join(OUT_DIR, "household_clusters.csv"), index=False)
 
-    profile_vars = [c for c in ["quintile_richesse", "region", "milieu", "electricite",
-                                 "eau_amelioree", "taille_menage"] if c in df.columns]
+    profile_vars = [c for c in ["quintile_richesse", "region", "milieu", "electrifie",
+                                 "source_eau", "taille_menage"] if c in df.columns]
     profiles = df.groupby("cluster")[profile_vars].mean()
     profiles["n_menages"] = df.groupby("cluster").size()
     profiles.to_csv(os.path.join(REPORT_DIR, "cluster_profiles.csv"))

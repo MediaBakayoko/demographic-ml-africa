@@ -1,0 +1,34 @@
+Random Forest: R²=0.603, MAE=1.03 enfants
+
+Top variables explicatives (Random Forest):
+age                   0.714594
+quintile_richesse     0.137604
+region                0.051764
+alphabetisation       0.044998
+instruction_niveau    0.041132
+milieu                0.009908
+
+=== Régression de Poisson pondérée (nb enfants nés vivants) ===
+
+                   Generalized Linear Model Regression Results                    
+==================================================================================
+Dep. Variable:     nb_enfants_nes_vivants   No. Observations:                14877
+Model:                                GLM   Df Residuals:                 14870.00
+Model Family:                     Poisson   Df Model:                            6
+Link Function:                        Log   Scale:                          1.0000
+Method:                              IRLS   Log-Likelihood:                -24244.
+Date:                    Wed, 25 Nov 2026   Deviance:                       17805.
+Time:                            20:08:36   Pearson chi2:                 1.54e+04
+No. Iterations:                         5   Pseudo R-squ. (CS):             0.7590
+Covariance Type:                nonrobust                                         
+======================================================================================
+                         coef    std err          z      P>|z|      [0.025      0.975]
+--------------------------------------------------------------------------------------
+const                 -0.9775      0.041    -24.128      0.000      -1.057      -0.898
+age                    0.0661      0.001    111.249      0.000       0.065       0.067
+instruction_niveau    -0.2434      0.008    -32.446      0.000      -0.258      -0.229
+milieu                 0.0796      0.014      5.727      0.000       0.052       0.107
+region                 0.0108      0.001      7.701      0.000       0.008       0.014
+quintile_richesse     -0.1030      0.006    -18.722      0.000      -0.114      -0.092
+alphabetisation        0.0036      0.000     10.202      0.000       0.003       0.004
+======================================================================================

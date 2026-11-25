@@ -19,14 +19,13 @@ from sklearn.model_selection import train_test_split
 from sklearn.metrics import r2_score, mean_absolute_error
 
 BASE = os.path.join(os.path.dirname(__file__), "..")
-IN_PATH = os.path.join(BASE, "data", "processed", "women_dataset.csv")
+IN_PATH = os.path.join(BASE, "data", "processed", "women_fertility.csv")
 REPORT_DIR = os.path.join(BASE, "reports")
 FIG_DIR = os.path.join(REPORT_DIR, "figures")
 os.makedirs(FIG_DIR, exist_ok=True)
 
-FEATURES = ["age", "niveau_instruction", "milieu", "region",
-            "utilisation_contraception_actuelle", "age_premiere_union", "quintile_richesse"]
-TARGET = "enfants_nes_vivants"
+FEATURES = ["age", "instruction_niveau", "milieu", "region", "quintile_richesse", "alphabetisation"]
+TARGET = "nb_enfants_nes_vivants"
 
 
 def run():
@@ -35,7 +34,7 @@ def run():
     X = df[feats].apply(pd.to_numeric, errors="coerce")
     X = X.fillna(X.median())
     y = df[TARGET]
-    w = df["weight"] if "weight" in df.columns else np.ones(len(df))
+    w = df["poids_femme"] if "poids_femme" in df.columns else np.ones(len(df))
 
     # Random Forest
     X_train, X_test, y_train, y_test, w_train, w_test = train_test_split(
