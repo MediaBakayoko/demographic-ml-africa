@@ -8,14 +8,14 @@ Les enquetes demographiques et de sante (EDS/DHS) sont la source de reference po
 dynamiques de fecondite, de mortalite infantile et les profils socioeconomiques des menages en
 Afrique subsaharienne. Ce projet applique des methodes de Machine Learning a l'EDS Cote d'Ivoire
 2021 (DHS-8) pour repondre a trois questions :
-1. Quels facteurs expliquent les differences de fecondite entre menages et regions ?
+1. Quels facteurs expliquent les differences de fecondite entre menages et districts ?
 2. Peut-on identifier des profils socioeconomiques de menages a partir de leurs conditions de vie ?
 3. Quels facteurs sont associes au risque de mortalite infantile (avant 5 ans) ?
 
 ## Les donnees
 
 14 766 menages, 14 877 femmes de 15 a 49 ans, 10 645 enfants nes dans les 5 dernieres annees,
-couvrant les 14 regions administratives de Cote d'Ivoire. Enquete nationale representative,
+couvrant les 14 districts administratives de Cote d'Ivoire. Enquete nationale representative,
 ponderations d'echantillonnage appliquees dans toutes les analyses.
 
 ## Precision methodologique : quintile de richesse different de fecondite et de mortalite
@@ -47,7 +47,7 @@ de la fecondite, davantage que la seule urbanisation.
 
 ![Courbe ROC mortalite](reports/figures/child_mortality_roc.png)
 
-La classification du risque de deces avant 5 ans (region, milieu, instruction de la mere,
+La classification du risque de deces avant 5 ans (district, milieu, instruction de la mere,
 quintile de richesse) atteint une AUC de 0,56 - performance modeste. C'est un resultat honnete :
 la mortalite infantile est un evenement rare (6,5% des enfants dans cet echantillon) et
 multifactoriel, difficile a predire avec seulement 4 variables socio-demographiques. Les fichiers
@@ -63,14 +63,14 @@ fait emerger 2 groupes nets :
 - **Groupe majoritaire (10 171 menages)** : quintile de richesse moyen 3,45, taille moyenne 4,60 personnes.
 - **Groupe minoritaire (4 595 menages)** : quintile de richesse moyen 1,34, taille moyenne 4,70 personnes.
 
-## Disparites regionales : un clivage Nord-Ouest / Sud-Est
+## Disparites entre districts : un clivage Nord-Ouest / Sud-Est
 
 ![Carte fecondite](reports/maps/fertility_by_region.png)
 
 ![Carte mortalite](reports/maps/mortality_by_region.png)
 
 Les deux cartes convergent vers le meme clivage geographique :
-- **Fecondite la plus elevee** : Denguele (3,70 enfants/femme), Woroba (3,51) - regions du Nord-Ouest.
+- **Fecondite la plus elevee** : Denguele (3,70 enfants/femme), Woroba (3,51) - districts du Nord-Ouest.
 - **Fecondite la plus faible** : Abidjan (1,56), Yamoussoukro (1,80) - poles urbains.
 - **Mortalite infantile la plus elevee** : Woroba (105 pour 1000), Denguele (99 pour 1000).
 - **Mortalite infantile la plus faible** : Comoe (31 pour 1000), Lagunes (34 pour 1000).
@@ -78,14 +78,14 @@ Les deux cartes convergent vers le meme clivage geographique :
 Le Nord-Ouest du pays (Denguele, Woroba) cumule a la fois la fecondite la plus elevee et la
 mortalite infantile la plus elevee - un double signal de vulnerabilite demographique qui appelle
 un ciblage prioritaire des politiques de sante reproductive et de planification familiale dans
-ces regions.
+ces districts.
 
 ## Recommandations
 
 1. **Cibler les programmes d'education des filles et de planification familiale sur le
    Nord-Ouest** (Denguele, Woroba, Montagnes) ou la fecondite et la mortalite infantile sont
    simultanement les plus elevees.
-2. **Renforcer l'acces aux soins de sante maternelle et infantile** dans ces memes regions,
+2. **Renforcer l'acces aux soins de sante maternelle et infantile** dans ces memes districts,
    la mortalite y etant pres de 3 fois superieure a celle du Sud (Comoe, Lagunes).
 3. **Ne pas confondre richesse et fecondite dans le ciblage** : le quintile de richesse a un effet
    propre (-0,10) mais l'instruction a un effet plus de deux fois superieur (-0,24) - investir

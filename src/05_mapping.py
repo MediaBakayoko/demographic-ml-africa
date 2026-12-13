@@ -83,7 +83,7 @@ def run():
                                 (c.x, c.y), fontsize=7, fontweight="bold", ha="center", va="center",
                                 color="black",
                                 bbox=dict(boxstyle="round,pad=0.15", facecolor="white", edgecolor="none", alpha=0.8))
-            ax.set_title(f"{label} par region. Cote d'Ivoire 2021 (EDS/DHS)")
+            ax.set_title(f"{label} par district. Cote d'Ivoire 2021 (EDS/DHS)")
             ax.axis("off")
             plt.tight_layout()
             plt.savefig(os.path.join(MAP_DIR, fname), dpi=200, bbox_inches="tight")

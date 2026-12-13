@@ -23,12 +23,12 @@ menages en Cote d'Ivoire ?
 > graphiques, cartes). Voir `data/raw/README.md` pour la procedure d'obtention des donnees.
 
 ## Objectifs
-1. Identifier les facteurs associes aux differences de fecondite entre menages/regions.
+1. Identifier les facteurs associes aux differences de fecondite entre menages/districts.
 2. Construire des profils socioeconomiques de menages.
 3. Explorer les facteurs associes au risque de mortalite infantile.
 4. Distinguer explicitement le **quintile de richesse** (indice d'actifs relatif, construit par
    DHS) des indicateurs de fecondite et de mortalite - ce sont des concepts differents.
-5. Cartographier les disparites regionales (14 regions/districts).
+5. Cartographier les disparites entre districts (14 districts).
 
 ## Methodologie
 1. **Construction du dataset** (`src/01_build_dataset.py`) : menages (HR), femmes (IR), enfants (KR).
@@ -37,9 +37,9 @@ menages en Cote d'Ivoire ?
 3. **Analyse de la fecondite** (`src/03_fertility_analysis.py`) : Random Forest + regression de
    Poisson ponderee du nombre d'enfants nes vivants.
 4. **Mortalite infantile** (`src/04_child_mortality.py`) : classification du risque de deces
-   avant 5 ans (region, milieu, instruction de la mere, quintile de richesse).
-5. **Cartographie regionale** (`src/05_mapping.py`) : fecondite et mortalite par region
-   (14 regions DHS, fond de carte GADM niveau 1).
+   avant 5 ans (district, milieu, instruction de la mere, quintile de richesse).
+5. **Cartographie par district** (`src/05_mapping.py`) : fecondite et mortalite par district
+   (14 districts DHS, fond de carte GADM niveau 1).
 
 Toutes les analyses appliquent les **ponderations d'echantillonnage DHS** (`v005`/`hv005`).
 
@@ -53,7 +53,7 @@ Toutes les analyses appliquent les **ponderations d'echantillonnage DHS** (`v005
   d'affiner avec plus de variables cliniques).
 - **Segmentation des menages** : 2 groupes (K-Means) distingues par electrification, source d'eau
   et richesse.
-- **Disparites regionales tres marquees** :
+- **Disparites entre districts tres marquees** :
   - Fecondite : Denguele 3,70 et Woroba 3,51 (Nord-Ouest) vs Abidjan 1,56 et Yamoussoukro 1,80.
   - Mortalite infantile : Woroba 105‰ et Denguele 99‰ vs Comoe 31‰ et Lagunes 34‰.
   - Les deux indicateurs convergent vers le meme clivage geographique Nord-Ouest/Sud-Est.

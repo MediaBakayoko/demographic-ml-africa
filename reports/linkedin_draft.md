@@ -3,7 +3,7 @@
 🇨🇮 FECONDITE ET MORTALITE INFANTILE EN COTE D'IVOIRE : CE QUE REVELENT LES DONNEES EDS 2021
 
 J'ai mene une analyse de Machine Learning sur l'Enquete Demographique et de Sante (EDS/DHS)
-Cote d'Ivoire 2021. 14 766 menages, 14 877 femmes, 10 645 enfants, 14 regions.
+Cote d'Ivoire 2021. 14 766 menages, 14 877 femmes, 10 645 enfants, 14 districts.
 
 🎯 Objectif : identifier les facteurs associes a la fecondite et a la mortalite infantile, et
 construire des profils socioeconomiques de menages.
@@ -22,7 +22,7 @@ mesure de fecondite ni de mortalite - un indicateur distinct, traite comme tel d
 
 💡 Implication : le double signal de vulnerabilite du Nord-Ouest (fecondite elevee + mortalite
 elevee) appelle un ciblage prioritaire des politiques de sante reproductive et d'education des
-filles dans ces regions specifiques, plutot qu'une approche nationale uniforme.
+filles dans ces districts specifiques, plutot qu'une approche nationale uniforme.
 
 💻 Code, methodologie et resultats complets (aucune microdonnee individuelle, conformement aux
 conditions d'utilisation DHS) :
